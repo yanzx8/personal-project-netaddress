@@ -1,0 +1,73 @@
+/** 设计令牌：与 docs/handover/02-design-system.md（v2.0 工程图册）保持一致。 */
+:root {
+  --color-paper: #f2f3ef;
+  --color-paper-deep: #e1e5e0;
+  --color-ink: #14181c;
+  --color-ink-2: #4e5964;
+  --color-rule: #c4cac4;
+  --color-accent: #1e4bd8;
+  --color-accent-ink: #17379e;
+  --color-muted-on-dark: #a8b2bc;
+  --color-rule-on-dark: #2e3740;
+  --color-accent-on-dark: #8fa9ff;
+
+  --chart-1: #1e4bd8;
+  --chart-2: #14181c;
+  --chart-3: #b87a0e;
+  --chart-4: #0f7a68;
+  --chart-5: #8a4f9e;
+
+  --font-display: "Archivo Variable", "Archivo", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+
+  --fs-display: clamp(3rem, 8vw, 7.5rem);
+  --fs-h1: clamp(2.25rem, 4.6vw, 4rem);
+  --fs-h2: clamp(1.75rem, 3vw, 2.5rem);
+  --fs-h3: clamp(1.25rem, 1.8vw, 1.5rem);
+  --fs-lead: clamp(1.125rem, 1.4vw, 1.375rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-label: 0.75rem;
+  --fs-num: clamp(2.5rem, 5vw, 4.5rem);
+  --fs-index: clamp(3rem, 6vw, 5.5rem);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+  --space-11: 160px;
+
+  --layout-max: 1320px;
+  --layout-pad: clamp(20px, 4vw, 48px);
+  --gutter: 24px;
+  --grid-step: 24px;
+
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+
+  --dur-fast: 160ms;
+  --dur-preview: 200ms;
+  --dur-reveal: 480ms;
+  --dur-enter: 240ms;
+  --ease-out: ease-out;
+  --ease-reveal: cubic-bezier(0.22, 1, 0.36, 1);
+  --stagger: 60ms;
+
+  --z-header: 10;
+  --z-menu: 20;
+  --z-texture: 9999;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --gutter: 16px;
+  }
+}
